@@ -32,9 +32,10 @@ Penhaven doesn't run an AI service. The assistant uses only the AI you choose:
 - **Your own server** (for example Ollama on your home network). Requests go only to the address you enter.
 - **Web search.** With Claude, the assistant can search the web for a question. The search is run by Anthropic on your key.
 
-You decide what AI can see. Hidden text is never sent to any AI. Locked notes are never sent to a cloud AI or your own server; Apple's on-device model can read one, on the device, only when you've unlocked it and ask about it, or turned on Include Locked Notes (which asks for Face ID). Each folder's AI Instructions can limit AI to `off`, `on-device`, `my-server`, `private-cloud` or `cloud`, and every feature follows that limit.
 - **Apple Private Cloud** (when available). Apple's larger model on Apple's Private Cloud Compute servers, which use what's sent only for the answer and don't keep it.
 - **Pictures you turn into diagrams, and Illustrate ▸ Draw.** A picture of the sketch, or the words and the paragraph around them, go to the AI you've set up, if the folder allows it.
+
+You decide what AI can see. Hidden text is never sent to any AI. Locked notes are never sent to a cloud AI or your own server; Apple's on-device model can read one, on the device, only when you've unlocked it and ask about it, or turned on Include Locked Notes (which asks for Face ID). Each folder's AI Instructions can limit AI to `off`, `on-device`, `my-server`, `private-cloud` or `cloud`, and every feature follows that limit.
 
 ## Other things Penhaven can connect to — only when you turn them on
 
@@ -54,4 +55,4 @@ If this policy changes, the new version will be posted here with its date, and P
 
 ## Contact
 
-Questions: use the support link on Penhaven's App Store page.
+Questions: see the [support page](https://boblablaw.github.io/penhaven-site/), which is also linked from Penhaven's App Store page.
