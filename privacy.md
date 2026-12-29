@@ -31,7 +31,6 @@ Penhaven doesn't run an AI service. The assistant uses only the AI you choose:
 - **Your own Claude (Anthropic), OpenAI or OpenRouter account.** When you ask the assistant something, the notes it needs for that question are sent to that company with your API key. Their privacy policy applies to that data, and they bill you directly. Your keys are stored in your Keychain.
 - **Your own server** (for example Ollama on your home network). Requests go only to the address you enter.
 - **Web search.** With Claude, the assistant can search the web for a question. The search is run by Anthropic on your key.
-
 - **Apple Private Cloud** (when available). Apple's larger model on Apple's Private Cloud Compute servers, which use what's sent only for the answer and don't keep it.
 - **Pictures you turn into diagrams, and Illustrate ▸ Draw.** A picture of the sketch, or the words and the paragraph around them, go to the AI you've set up, if the folder allows it.
 
